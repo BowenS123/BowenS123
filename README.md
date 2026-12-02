@@ -16,6 +16,13 @@ Ik bouw graag dingen waar hardware en software samenkomen: microcontrollers, FPG
 - [Autonome robotwagen](https://github.com/BowenS123/mtb-task-robotcar-BowenS123): Wagen die een parcours rijdt en obstakels ontwijkt. Technologie: PSoC 6, CapSense, IMU, ultrasoon
 - [Soldeerstation](https://github.com/BowenS123/Soldeerstation): Zelf ontworpen soldeerstation: schema, PCB en behuizing. Technologie: Altium, PCB-ontwerp, 3D-print
 
+**Lopende projecten**
+
+- VisionValidatie (met Brightest): testopstelling die met een camera en CAN controleert of het dashboard van een elektrische bus klopt. ESP32, HSV, CAN, MQTT
+- ModuFab (Industrial Automation): modulaire meubelfabriek met 4 cellen, elk met een Beckhoff-PLC, gekoppeld via DDS. Ik bouw de digital twin in Visual Components, gekoppeld via ADS
+- Real-time duelgame op een PYNQ-Z2 (Embedded Operating Systems): FreeRTOS, 2 UDP-streams met lwIP en HDMI-output via de FPGA
+- PCB-defecten herkennen met Edge AI (Smart Systems): YOLOv8n in DEEPCRAFT Studio voor de PSoC Edge E84, mAP@0.5 van 0,93 op de testset
+
 **Vaardigheden**
 
 - **Programmeren:** C/C++, Python, CUDA, PLC (TwinCAT 3)
