@@ -10,7 +10,8 @@ Ik bouw graag dingen waar hardware en software samenkomen: microcontrollers, FPG
 **Uitgelichte projecten**
 
 - [Industry 4.0: productielijn](https://github.com/BowenS123/2EAI-PEN-2526-Industry4): Geautomatiseerde lijn die ingrediënten scant, weegt, controleert en mengt (team van 4). Technologie: Beckhoff TwinCAT 3, EtherCAT, PSoC 6, ESP32, MQTT
-- [LoRa-weerstation](https://github.com/BowenS123/PXLDIGITAL_GREEN_PROJECT_RESEARCH_Lora): Sensorbox die GPS, temperatuur en licht via LoRa naar een dashboard stuurt, getest over 1,1 km. Technologie: ESP32, LoRa E220, Raspberry Pi 5, Node-RED
+- [LoRa-weerstation](https://github.com/BowenS123/PXLDIGITAL_GREEN_PROJECT_RESEARCH_Lora): Sensorbox die GPS, temperatuur en licht via LoRa naar een dashboard stuurt, getest over 1,07 km. Technologie: ESP32, LoRa E220, Raspberry Pi 5, Node-RED
+- [Line encoding in hardware](https://github.com/BowenS123/3EAI-DC-2627-LineEncoding): Manchester en Differential Manchester in de Smart I/O van een PSoC 6, zonder CPU, getest tot 10 Mbit/s (team van 2). Technologie: PSoC 6, Smart I/O, SPI, C, ModusToolbox
 - [SOC_CAR](https://github.com/BowenS123/SOC_CAR): Robotwagen aangestuurd door een PYNQ-Z2 met eigen IP-blokken in plaats van een Arduino. Technologie: Zynq, Vivado, Vitis, VHDL
 - [Autonome robotwagen](https://github.com/BowenS123/mtb-task-robotcar-BowenS123): Wagen die een parcours rijdt en obstakels ontwijkt. Technologie: PSoC 6, CapSense, IMU, ultrasoon
 - [Soldeerstation](https://github.com/BowenS123/Soldeerstation): Zelf ontworpen soldeerstation: schema, PCB en behuizing. Technologie: Altium, PCB-ontwerp, 3D-print
